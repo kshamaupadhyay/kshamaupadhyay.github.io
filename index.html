@@ -219,7 +219,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
       <div class="btns rv">
         <a class="btn primary" href="#projects">View projects →</a>
         <a class="btn" href="#contact">Get in touch</a>
-        <a class="btn" href="resume.pdf" target="_blank" rel="noopener">↓ Resume</a>
+        <a class="btn" href="Kshama_Upadhyay_Resume.pdf" target="_blank" rel="noopener">↓ Resume</a>
       </div>
     </div>
     <div class="panel rv" aria-label="Impact summary">
@@ -230,7 +230,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
       <div class="rows">
         <div class="row"><span>month-end reporting</span><b>4+ hrs → 15 min</b></div>
         <div class="row"><span>rows reconciled, 5+ systems</span><b>1M+</b></div>
-        <div class="row"><span>reporting accuracy</span><b>+30%</b></div>
+        <div class="row"><span>recurring reports owned</span><b>15+</b></div>
         <div class="row"><span>API throughput</span><b>1,576 req/s</b></div>
         <div class="row-foot">4 rows returned · 0 discrepancies <span class="cursor"></span></div>
       </div>
@@ -255,7 +255,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
       <div class="stats">
         <div class="stat rv"><b>4h → 15m</b><span>Month-end reporting, automated end to end</span></div>
         <div class="stat rv"><b>1M+</b><span>Rows reconciled across 5+ source systems</span></div>
-        <div class="stat rv"><b>+30%</b><span>Reporting accuracy from SQL validation rules</span></div>
+        <div class="stat rv"><b>15+</b><span>Recurring finance reports and dashboards owned</span></div>
         <div class="stat rv"><b>18</b><span>Public projects with code, tests and READMEs</span></div>
       </div>
       </div>
@@ -272,12 +272,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
       <div class="job rv">
         <div class="job-card">
           <div class="job-head"><h3>Business &amp; Data Analyst</h3><span class="when">Jul 2023 – Jun 2024</span></div>
-          <p class="org">FinEdge Analytics Pvt. Ltd. · Financial analytics firm · Mumbai, India · Part-time</p>
+          <p class="org">FinEdge Analytics Pvt. Ltd. · Financial analytics firm · Mumbai, India · Full-time</p>
           <ul>
             <li>Automated month-end reconciliation and recurring reporting with Excel VBA and Power Query, cutting <strong>4+ hours to under 15 minutes</strong> per cycle.</li>
-            <li>Built SQL validation rules and reconciliations across <strong>5+ source systems and 1M+ rows</strong>, catching errors before they reached leadership and raising reporting accuracy <strong>30%</strong>.</li>
+            <li>Reconciled data from <strong>5+ source systems (1M+ rows)</strong> each reporting cycle, tracing mismatches back to source so every number was accurate before it reached stakeholders.</li>
             <li>Built and owned <strong>15+ KPI dashboards</strong> in Power BI, Tableau, QuickSight and Excel for finance, operations and leadership.</li>
-            <li>Led root cause analysis on pricing and cost anomalies and presented fixes to leadership; several were approved and implemented.</li>
+            <li>Investigated pricing, cost, and profitability variances, traced each to its root cause, and wrote up fixes for leadership.</li>
           </ul>
           <div class="chips"><span>SQL</span><span>Excel VBA</span><span>Power Query</span><span>Power BI</span><span>Tableau</span><span>QuickSight</span></div>
         </div>
@@ -288,7 +288,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
           <p class="org">Set2Close (B2B RevOps consultancy) · External client project · Northeastern University</p>
           <ul>
             <li>With a 5-person team, analyzed the client's real CRM data across the full funnel: conversion, speed-to-stage and cohorts.</li>
-            <li>Showed the core problem was <strong>churn after the sale, not lead generation</strong>, and built a lead-scoring model and dashboards leadership used in planning.</li>
+            <li>Showed the core problem was <strong>churn after the sale, not lead generation</strong>; I owned the funnel conversion analysis, rep workload heatmap, dashboards, and final presentation.</li>
             <li>Presented <strong>5 recommendations</strong> to the client's leadership, including clear stage-handoff rules and a customer success function.</li>
           </ul>
           <div class="chips"><span>SQL</span><span>Python</span><span>Power BI</span><span>Tableau</span></div>
@@ -405,12 +405,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
     <p class="sec-label rv" style="justify-content:center"><em>06</em> contact</p>
     <h2 class="rv">Have data that needs answers?</h2>
     <p class="intro rv">I'd love to hear about the problem you're working on. The fastest way to reach me is email or LinkedIn.</p>
-    <a class="email rv" href="mailto:kshamau16@gmail.com">kshamau16@gmail.com</a>
+    <a class="email rv" id="email-link" href="mailto:kshamau16@gmail.com" title="Click to copy">kshamau16@gmail.com</a>
+    <p class="intro rv" id="email-note" style="margin-top:6px;font-size:14px">Click the address to copy it, or use the button below to write in Gmail.</p>
     <div class="btns rv">
-      <a class="btn primary" href="mailto:kshamau16@gmail.com">Email me →</a>
+      <a class="btn primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=kshamau16@gmail.com" target="_blank" rel="noopener">Email me →</a>
       <a class="btn" href="https://linkedin.com/in/kshama-upadhyay" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a class="btn" href="https://github.com/kshamaupadhyay" target="_blank" rel="noopener">GitHub ↗</a>
-      <a class="btn" href="resume.pdf" target="_blank" rel="noopener">↓ Resume</a>
+      <a class="btn" href="Kshama_Upadhyay_Resume.pdf" target="_blank" rel="noopener">↓ Resume</a>
     </div>
   </div>
 </section>
@@ -439,6 +440,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
     cards.forEach(function(c){c.classList.toggle('hide',f!=='all'&&c.getAttribute('data-c')!==f); c.classList.add('in')});
   })});
 })();
+</script>
+<script>
+(function(){var a=document.getElementById("email-link"),n=document.getElementById("email-note");if(!a)return;
+a.addEventListener("click",function(e){if(!navigator.clipboard)return;e.preventDefault();
+navigator.clipboard.writeText("kshamau16@gmail.com").then(function(){n.textContent="Copied kshamau16@gmail.com to your clipboard.";},function(){window.location.href="mailto:kshamau16@gmail.com";});});})();
 </script>
 </body>
 </html>
